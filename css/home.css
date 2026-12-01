@@ -788,6 +788,16 @@ a.pillar:hover .pillar-name::after {
     line-height: 1.3;
 }
 
+.tutor-mini-role {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-align: center;
+    margin-top: -0.35rem;
+}
+
 .tutor-mini-subjects {
     display: flex;
     flex-wrap: wrap;
